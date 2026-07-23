@@ -92,6 +92,23 @@ Alignment parameters and output formats are configured in `config/config.yaml`.
 
 ---
 
+## Loanword inventory
+
+`scripts/` builds the Portuguese-loanword inventory for the corpus:
+
+- `parse_avila.py` — parse the Avila (2021) dictionary (headwords, etymologies, native list).
+- `finalize_loanwords.py` — Avila-confirmed loans → `final_loanwords.tsv`.
+- `find_corpus_loanwords_aligned.py` — match each Nheengatu type against the Portuguese
+  words co-occurring in its aligned sentence, under Cruz (2011) adaptation rules →
+  `corpus_loanwords_aligned.tsv`.
+- `curate_corpus_loanwords.py` — flag names/numerals and report the count →
+  `corpus_loanwords_final.tsv` (the final inventory).
+
+An automatic, high-recall candidate inventory (~6% of Nheengatu types); proper-noun
+filtering is heuristic, so the list is intended for manual review.
+
+---
+
 ## Experiments
 
 | #  | Folder | Method |
@@ -165,9 +182,9 @@ nhengatu-constitution/
 ├── data/processed/        # aligned corpora (5,028 / 4,997 pairs) + Spanish control set
 ├── sentence_output/       # high-confidence sentence pairs
 ├── experiments/           # 01_word2vec · 02_fasttext · 03_crosslingual · 05_visualization · 06_typological_analysis
-├── notebooks/colab/       # finetune_xlmr · control_pt_vs_es · control_multiseed
+├── notebooks/colab/       # finetune_xlmr · control_pt_vs_es · control_multiseed · sig_test
 ├── config/config.yaml     # pipeline configuration
-├── scripts/ · tests/      # utilities and tests
+├── scripts/ · tests/      # loanword-inventory pipeline, utilities, tests
 └── Makefile               # build automation
 ```
 

@@ -1,0 +1,487 @@
+nheengatu	freq	portugues	cooc	tier	flags	keep
+maria	282	maria	281	aligned-seg	proper,identity	no
+usú	276	uso	1	aligned-seg	low-cooc	yes
+mayé	256	mãe	2	aligned-seg		yes
+ley	155	lei	116	aligned-seg		yes
+istadu	150	estado	71	aligned-seg	proper	no
+pedro	144	pedro	143	aligned-seg	proper,identity	no
+puderi	122	poder	7	confirmed	proper	no
+distritu	114	distrito	98	aligned-seg	proper	no
+ana	111	ana	1	aligned-seg	identity,low-cooc	yes
+umaã	109	uma	2	aligned-seg		yes
+papéra	97	papel	0	confirmed	low-cooc	yes
+iii	89	iii	79	aligned-seg	proper,numeral,identity	no
+art	64	art	55	aligned-seg	numeral,identity	no
+manha	57	mãe	1	confirmed	low-cooc	yes
+dinheru	56	dinheiro	1	confirmed	low-cooc	yes
+são	52	são	52	aligned-seg	identity	yes
+uniãu	50	união	45	aligned-seg	proper	no
+publiku	46	público	29	aligned-seg	proper	no
+ministeriu	46	ministério	34	aligned-seg	proper	no
+republika	46	república	38	aligned-seg	proper	no
+senadu	45	senado	40	aligned-seg	proper	no
+gabriel	45	gabriel	45	aligned-seg	proper,identity	no
+kamixá	45	camisa	44	confirmed		yes
+direitu	43	direito	14	aligned-seg		yes
+saára	43	salá	1	aligned-seg	low-cooc	yes
+sesãu	41	sessão	4	aligned-seg		yes
+governu	39	governo	3	aligned-seg		yes
+juiz	36	juiz	4	aligned-seg	identity	yes
+guvernu	33	governo	5	aligned-seg		yes
+ministru	33	ministro	14	aligned-seg	proper	no
+xirura	33	ceroula	0	confirmed	low-cooc	yes
+pulisia	32	polícia	14	aligned-seg		yes
+artigu	31	artigo	25	aligned-seg		yes
+artigo	28	artigo	24	aligned-seg	identity	yes
+kuntari	25	contar	0	confirmed	low-cooc	yes
+paya	25	pai	0	confirmed	low-cooc	yes
+antônio	25	antônio	25	aligned-seg	proper,identity	no
+mucú	25	moço	1	aligned-seg	low-cooc	yes
+vii	21	vii	15	aligned-seg	proper,numeral,identity	no
+partidu	20	partido	8	aligned-seg		yes
+garapá	20	garapa	0	confirmed	identity,low-cooc	yes
+kãmaára	19	câmara	16	aligned-seg	proper	no
+município	19	município	1	aligned-seg	proper,identity,low-cooc	no
+pagari	19	pagar	0	confirmed	low-cooc	yes
+deputadu	19	deputado	2	aligned-seg	proper	no
+prujetu	19	projeto	11	aligned-seg		yes
+pulitiku	16	político	7	aligned-seg		yes
+maié	16	mãe	2	aligned-seg		yes
+caput	15	caput	14	aligned-seg	identity	yes
+televisãu	14	televisão	5	aligned-seg		yes
+kâmaára	14	câmara	14	aligned-seg	proper	no
+social	13	social	11	aligned-seg	identity	yes
+musasá	13	para	0	confirmed	low-cooc	yes
+união	13	união	12	aligned-seg	proper,identity	no
+catarina	13	catarina	13	aligned-seg	proper,identity	no
+fin	13	fin	2	aligned-seg	identity	yes
+puder	12	poder	2	aligned-seg	proper	no
+viii	12	viii	6	aligned-seg	proper,numeral,identity	no
+constituição	12	constituição	8	aligned-seg	proper,identity	no
+prazu	12	prazo	11	aligned-seg		yes
+até	11	até	9	confirmed	identity	yes
+presu	11	preso	3	aligned-seg		yes
+karera	10	carreira	8	aligned-seg		yes
+dekretu	10	decreto	5	aligned-seg		yes
+ate	10	até	7	confirmed	identity	yes
+judisiariu	10	judiciário	7	aligned-seg	proper	no
+vutu	10	voto	3	aligned-seg		yes
+kuia	10	cuia	9	aligned-seg		yes
+economia	9	economia	3	aligned-seg	identity	yes
+empresa	9	empresa	1	aligned-seg	identity,low-cooc	yes
+legislativa	9	legislativa	9	aligned-seg	identity	yes
+meza	9	mesa	5	confirmed	proper	no
+uniyãu	9	união	9	aligned-seg	proper	no
+direito	8	direito	5	aligned-seg	identity	yes
+república	8	república	6	aligned-seg	proper,identity	no
+radio	8	rádio	2	aligned-seg	identity	yes
+poder	8	poder	8	aligned-seg	proper,identity	no
+kunta	8	conta	0	confirmed	low-cooc	yes
+prefetu	8	prefeito	6	aligned-seg	proper	no
+súmula	8	súmula	3	aligned-seg	identity	yes
+compadre	8	compadre	8	aligned-seg	identity	yes
+xipó	8	cipó	7	aligned-seg		yes
+tum	8	tum	1	aligned-seg	identity,low-cooc	yes
+ten	8	ten	1	aligned-seg	identity,low-cooc	yes
+rekursu	7	recurso	2	aligned-seg		yes
+atu	7	ato	5	aligned-seg		yes
+publika	7	pública	4	aligned-seg		yes
+guvernadur	7	governador	4	aligned-seg	proper	no
+xii	7	xii	5	aligned-seg	proper,numeral,identity	no
+inciso	7	inciso	4	aligned-seg	identity	yes
+salário	7	salário	2	aligned-seg	identity	yes
+público	7	público	7	aligned-seg	proper,identity	no
+kumisãu	7	comissão	5	aligned-seg	proper	no
+prupusta	7	proposta	5	aligned-seg		yes
+judisiáriu	6	judiciário	2	aligned-seg	proper	no
+republica	6	república	6	aligned-seg	proper,identity	no
+prusesu	6	processo	5	aligned-seg		yes
+publico	6	público	4	aligned-seg	proper,identity	no
+radiu	6	rádio	4	aligned-seg		yes
+municipal	6	municipal	3	aligned-seg	proper,identity	no
+por	6	por	5	aligned-seg	identity	yes
+cento	6	cento	4	aligned-seg	identity	yes
+ensino	6	ensino	3	aligned-seg	identity	yes
+kada	6	cada	6	aligned-seg		yes
+barra	6	barra	4	confirmed	proper,identity	no
+tucumã	6	tucumã	6	aligned-seg	identity	yes
+repúblika	5	república	5	aligned-seg	proper	no
+ministériu	5	ministério	4	aligned-seg	proper	no
+pública	5	pública	3	aligned-seg	identity	yes
+mukiriari	5	criar	0	confirmed	low-cooc	yes
+arts	5	arts	5	aligned-seg	identity	yes
+kaput	5	caput	4	aligned-seg		yes
+reséita	5	receita	4	aligned-seg		yes
+previdência	5	previdência	5	aligned-seg	identity	yes
+programa	5	programa	3	aligned-seg	proper,identity	no
+utubru	5	outubro	3	aligned-seg		yes
+kamaára	5	câmara	4	aligned-seg	proper	no
+vaga	5	vaga	4	aligned-seg	identity	yes
+legislativu	5	legislativo	5	aligned-seg	proper	no
+joão	5	joão	5	aligned-seg	proper,identity	no
+barcelos	5	barcelos	5	aligned-seg	proper,identity	no
+madalena	5	madalena	5	aligned-seg	proper,identity	no
+pixana	5	bixano	0	confirmed	low-cooc	yes
+lúcia	5	lúcia	5	aligned-seg	proper,identity	no
+culo	5	culo	2	aligned-seg	identity	yes
+fom	5	fom	2	aligned-seg	identity	yes
+viaji	4	viagem	0	confirmed	low-cooc	yes
+lista	4	lista	2	aligned-seg	identity	yes
+dez	4	dez	3	aligned-seg	identity	yes
+autoridade	4	autoridade	3	aligned-seg	identity	yes
+juíz	4	juiz	2	aligned-seg	identity	yes
+jurídica	4	jurídica	3	aligned-seg	identity	yes
+urgãu	4	órgão	2	aligned-seg		yes
+executivo	4	executivo	2	aligned-seg	proper,identity	no
+medida	4	medida	1	aligned-seg	identity,low-cooc	yes
+istadual	4	estadual	2	aligned-seg		yes
+receberi	4	receber	2	aligned-verb		yes
+fundamental	4	fundamental	3	aligned-seg	identity	yes
+tribunais	4	tribunais	3	aligned-seg	proper,identity	no
+pudei	4	poder	1	aligned-verb	proper,low-cooc	no
+numeari	4	nomear	4	aligned-verb		yes
+juís	4	juiz	4	aligned-seg		yes
+parti	4	parte	1	aligned-seg	low-cooc	yes
+josé	4	josé	4	aligned-seg	proper,identity	no
+real	4	real	1	aligned-seg	identity,low-cooc	yes
+tein	4	tein	2	aligned-seg	identity	yes
+direta	3	direta	2	aligned-seg	identity	yes
+jurídiku	3	jurídico	2	aligned-seg		yes
+mêza	3	mesa	3	confirmed	proper	no
+nurma	3	norma	2	aligned-seg		yes
+habeas	3	habeas	2	aligned-seg	identity	yes
+cidade	3	cidade	1	aligned-seg	identity,low-cooc	yes
+prezu	3	preso	1	confirmed	low-cooc	yes
+prefeito	3	prefeito	2	aligned-seg	proper,identity	no
+deveri	3	dever	0	confirmed	low-cooc	yes
+pulitika	3	política	1	aligned-seg	low-cooc	yes
+creditu	3	crédito	2	aligned-seg		yes
+petroleo	3	petróleo	2	aligned-seg	identity	yes
+prefeitu	3	prefeito	1	aligned-seg	proper,low-cooc	no
+tiã	3	tia	0	confirmed	identity,low-cooc	yes
+mais	3	mais	1	aligned-seg	identity,low-cooc	yes
+mista	3	mista	2	aligned-seg	identity	yes
+planu	3	plano	2	aligned-seg		yes
+formação	3	formação	3	aligned-seg	identity	yes
+patrimônio	3	patrimônio	3	aligned-seg	identity	yes
+servidor	3	servidor	3	aligned-seg	identity	yes
+paára	3	para	2	aligned-seg		yes
+janeiro	3	janeiro	3	aligned-seg	identity	yes
+sem	3	cem	3	aligned-seg		yes
+diretu	3	direito	2	aligned-seg		yes
+desdi	3	desde	3	aligned-seg		yes
+vetu	3	veto	3	aligned-seg		yes
+ezekutivu	3	executivo	3	aligned-seg	proper	no
+turnu	3	turno	2	aligned-seg		yes
+esekutivu	3	executivo	3	aligned-seg	proper	no
+tuxawa	3	tuxaua	1	aligned-seg	low-cooc	yes
+kaxirí	3	caxiri	3	aligned-seg		yes
+kakurí	3	cacuri	2	aligned-seg		yes
+baniua	3	baniua	3	aligned-seg	identity	yes
+kakuri	3	cacuri	2	aligned-seg		yes
+miguel	3	miguel	3	aligned-seg	proper,identity	no
+txáu	3	txau	1	aligned-seg	identity,low-cooc	yes
+prekatúriu	2	precatório	2	aligned-seg		yes
+krimi	2	crime	1	aligned-seg	low-cooc	yes
+federativu	2	federativo	1	aligned-seg	low-cooc	yes
+mayuria	2	maioria	2	aligned-seg		yes
+istraurdináriu	2	extraordinário	1	aligned-seg	low-cooc	yes
+pulítiku	2	político	1	aligned-seg	low-cooc	yes
+nurmativu	2	normativo	2	aligned-seg		yes
+trinta	2	trinta	2	aligned-seg	identity	yes
+voto	2	voto	2	aligned-seg	identity	yes
+capital	2	capital	2	aligned-seg	identity	yes
+militari	2	militar	1	aligned-verb	low-cooc	yes
+quinze	2	quinze	1	aligned-seg	identity,low-cooc	yes
+mil	2	mil	2	aligned-seg	numeral,identity	no
+kumarka	2	comarca	2	aligned-seg		yes
+português	2	português	1	aligned-seg	identity,low-cooc	yes
+juridiku	2	jurídico	1	aligned-seg	low-cooc	yes
+judisiari	2	judicial	1	aligned-verb	low-cooc	yes
+apusentadu	2	aposentado	1	aligned-seg	low-cooc	yes
+federai	2	federal	2	aligned-verb	proper	no
+kreditu	2	crédito	2	aligned-seg		yes
+saude	2	saúde	2	aligned-seg	identity	yes
+diretrises	2	diretrizes	2	aligned-seg		yes
+financeiro	2	financeiro	1	aligned-seg	identity,low-cooc	yes
+órgão	2	órgão	1	aligned-seg	identity,low-cooc	yes
+federais	2	federais	2	aligned-seg	proper,identity	no
+cargo	2	cargo	1	aligned-seg	identity,low-cooc	yes
+jurídico	2	jurídico	2	aligned-seg	identity	yes
+xxv	2	xxv	1	aligned-seg	numeral,identity,low-cooc	no
+gás	2	gás	2	aligned-seg	identity	yes
+natural	2	natural	2	aligned-seg	identity	yes
+petróleo	2	petróleo	2	aligned-seg	identity	yes
+combustivel	2	combustível	1	aligned-seg	identity,low-cooc	yes
+previa	2	prévia	2	aligned-seg	identity	yes
+politica	2	política	2	aligned-seg	identity	yes
+agricola	2	agrícola	2	aligned-seg	identity	yes
+reforma	2	reforma	2	aligned-seg	identity	yes
+agraria	2	agrária	2	aligned-seg	identity	yes
+venderi	2	vender	0	confirmed	low-cooc	yes
+tia	2	tia	0	confirmed	identity,low-cooc	yes
+gaz	2	gás	2	aligned-seg		yes
+mínimo	2	mínimo	2	aligned-seg	identity	yes
+medio	2	médio	1	aligned-seg	identity,low-cooc	yes
+regime	2	regime	2	aligned-seg	identity	yes
+públicas	2	públicas	1	aligned-seg	identity,low-cooc	yes
+sociedades	2	sociedades	2	aligned-seg	identity	yes
+pitá	2	poita	0	confirmed	low-cooc	yes
+sivil	2	civil	2	aligned-seg		yes
+saúde	2	saúde	2	aligned-seg	identity	yes
+apusentaduria	2	aposentadoria	1	aligned-seg	low-cooc	yes
+kaxuwera	2	cachoeira	0	confirmed	low-cooc	yes
+judisiaria	2	judiciária	1	aligned-seg	low-cooc	yes
+rádiu	2	rádio	1	aligned-seg	low-cooc	yes
+xiii	2	xiii	1	aligned-seg	proper,numeral,identity,low-cooc	no
+xiv	2	xiv	1	aligned-seg	numeral,identity,low-cooc	no
+setenta	2	setenta	2	aligned-seg	identity	yes
+congresu	2	congresso	2	aligned-seg	proper	no
+xxxiii	2	xxxii	1	aligned-seg	numeral,low-cooc	no
+yukiriari	2	criar	0	confirmed	low-cooc	yes
+siensia	2	ciência	2	aligned-seg		yes
+teknulugia	2	tecnologia	2	aligned-seg		yes
+desenvolvimento	2	desenvolvimento	1	aligned-seg	identity,low-cooc	yes
+econômico	2	econômico	1	aligned-seg	identity,low-cooc	yes
+integração	2	integração	2	aligned-seg	identity	yes
+tributariu	2	tributário	2	aligned-seg		yes
+exekutivu	2	executivo	2	aligned-seg	proper	no
+brazileru	2	brasileiro	2	aligned-seg		yes
+prusesari	2	processar	2	aligned-verb		yes
+krime	2	crime	1	aligned-seg	low-cooc	yes
+dekuru	2	decoro	2	aligned-seg		yes
+fevereru	2	fevereiro	2	aligned-seg		yes
+sauru	2	sábado	0	confirmed	low-cooc	yes
+extraurdinaria	2	extraordinária	2	aligned-seg		yes
+auturidade	2	autoridade	1	aligned-seg	low-cooc	yes
+sidadãu	2	cidadão	1	aligned-seg	low-cooc	yes
+periudu	2	período	2	aligned-seg		yes
+jurídika	2	jurídica	1	aligned-seg	low-cooc	yes
+pruvisuria	2	provisória	1	aligned-seg	low-cooc	yes
+apruvari	2	aprovar	1	aligned-verb	low-cooc	yes
+dekretari	2	decretar	2	aligned-verb		yes
+suberania	2	soberania	2	aligned-seg		yes
+estatuto	2	estatuto	2	aligned-seg	proper,identity	no
+joana	2	joana	2	aligned-seg	proper,identity	no
+piriripi	2	piriripi	2	aligned-seg	proper,identity	no
+surara	2	soldado	0	confirmed	low-cooc	yes
+marika	2	barriga	0	confirmed	low-cooc	yes
+poh	2	poh	2	aligned-seg	identity	yes
+maku	2	macu	1	aligned-seg	low-cooc	yes
+tefé	2	tefé	2	aligned-seg	proper,identity	no
+tukano	2	tukano	1	aligned-seg	identity,low-cooc	yes
+desana	2	desana	2	aligned-seg	identity	yes
+ianomámi	2	ianomámi	1	aligned-seg	identity,low-cooc	yes
+mãi	2	mãe	1	aligned-seg	low-cooc	yes
+matapí	2	matapi	2	aligned-seg	identity	yes
+makáka	2	macaco	0	confirmed	low-cooc	yes
+han	2	han	1	aligned-seg	identity,low-cooc	yes
+publicas	1	públicas	1	aligned-seg	identity,low-cooc	yes
+judiciaria	1	judiciária	1	aligned-seg	identity,low-cooc	yes
+julgadu	1	julgado	1	aligned-seg	low-cooc	yes
+benefísiu	1	benefício	1	aligned-seg	low-cooc	yes
+urdináriu	1	ordinário	1	aligned-seg	low-cooc	yes
+textu	1	texto	1	aligned-seg	low-cooc	yes
+três	1	três	1	aligned-seg	identity,low-cooc	yes
+judiciária	1	judiciária	1	aligned-seg	identity,low-cooc	yes
+corpus	1	corpus	1	aligned-seg	identity,low-cooc	yes
+data	1	data	1	aligned-seg	identity,low-cooc	yes
+eleyção	1	eleição	1	aligned-seg	low-cooc	yes
+exército	1	exército	1	aligned-seg	proper,identity,low-cooc	no
+aéronáutica	1	aeronáutica	1	aligned-seg	proper,identity,low-cooc	no
+auditores	1	auditores	1	aligned-seg	identity,low-cooc	yes
+istatutu	1	estatuto	1	aligned-seg	proper,low-cooc	no
+defensuria	1	defensoria	1	aligned-seg	proper,low-cooc	no
+lxxiv	1	lxxiv	1	aligned-seg	numeral,identity,low-cooc	no
+curpus	1	corpus	1	aligned-seg	low-cooc	yes
+tenki	1	tem	0	confirmed	low-cooc	yes
+pulísia	1	polícia	1	aligned-seg	low-cooc	yes
+juridika	1	jurídica	1	aligned-seg	low-cooc	yes
+naciunal	1	nacional	1	aligned-seg	proper,low-cooc	no
+key	1	que	1	aligned-seg	low-cooc	yes
+nurmas	1	normas	1	aligned-seg	low-cooc	yes
+limite	1	limite	1	aligned-seg	identity,low-cooc	yes
+úrgãus	1	órgãos	1	aligned-seg	low-cooc	yes
+crunugrama	1	cronograma	1	aligned-seg	low-cooc	yes
+tecnologia	1	tecnologia	1	aligned-seg	identity,low-cooc	yes
+administração	1	administração	1	aligned-seg	identity,low-cooc	yes
+verbas	1	verbas	1	aligned-seg	identity,low-cooc	yes
+comisau	1	comissão	1	aligned-seg	proper,low-cooc	no
+kinze	1	quinze	1	aligned-seg	low-cooc	yes
+segurança	1	segurança	1	aligned-seg	identity,low-cooc	yes
+economico	1	econômico	1	aligned-seg	identity,low-cooc	yes
+interesse	1	interesse	1	aligned-seg	identity,low-cooc	yes
+refinação	1	refinação	1	aligned-seg	identity,low-cooc	yes
+orgão	1	órgão	1	aligned-seg	identity,low-cooc	yes
+alcool	1	álcool	1	aligned-seg	identity,low-cooc	yes
+kapital	1	capital	1	aligned-seg	low-cooc	yes
+dístrito	1	distrito	1	aligned-seg	proper,identity,low-cooc	no
+turismu	1	turismo	1	aligned-seg	low-cooc	yes
+camaára	1	câmara	1	aligned-seg	proper,low-cooc	no
+terras	1	terras	1	aligned-seg	identity,low-cooc	yes
+concessão	1	concessão	1	aligned-seg	identity,low-cooc	yes
+alienação	1	alienação	1	aligned-seg	identity,low-cooc	yes
+hectares	1	hectares	1	aligned-seg	identity,low-cooc	yes
+contrato	1	contrato	1	aligned-seg	identity,low-cooc	yes
+fundações	1	fundações	1	aligned-seg	identity,low-cooc	yes
+empresas	1	empresas	1	aligned-seg	identity,low-cooc	yes
+outras	1	outras	1	aligned-seg	identity,low-cooc	yes
+previdencia	1	previdência	1	aligned-seg	identity,low-cooc	yes
+seguridade	1	seguridade	1	aligned-seg	identity,low-cooc	yes
+médiu	1	médio	1	aligned-seg	low-cooc	yes
+tempu	1	tempo	0	confirmed	low-cooc	yes
+geografia	1	geografia	1	aligned-seg	identity,low-cooc	yes
+geologia	1	geologia	1	aligned-seg	identity,low-cooc	yes
+décimos	1	décimos	1	aligned-seg	identity,low-cooc	yes
+dispesa	1	despesa	1	aligned-seg	low-cooc	yes
+pesua	1	pessoa	0	confirmed	low-cooc	yes
+infurmatika	1	informática	1	aligned-seg	low-cooc	yes
+yaka	1	jaca	0	confirmed	low-cooc	yes
+civil	1	civil	1	aligned-seg	numeral,identity,low-cooc	no
+saudi	1	saúde	1	aligned-seg	low-cooc	yes
+assembleya	1	assembleia	1	aligned-seg	proper,low-cooc	no
+comarca	1	comarca	1	aligned-seg	identity,low-cooc	yes
+promotor	1	promotor	1	aligned-seg	identity,low-cooc	yes
+privadu	1	privado	1	aligned-seg	low-cooc	yes
+oficiais	1	oficiais	1	aligned-seg	identity,low-cooc	yes
+registro	1	registro	1	aligned-seg	identity,low-cooc	yes
+concurso	1	concurso	1	aligned-seg	identity,low-cooc	yes
+comercio	1	comércio	1	aligned-seg	identity,low-cooc	yes
+fazenda	1	fazenda	1	aligned-seg	proper,identity,low-cooc	no
+setembro	1	setembro	1	aligned-seg	identity,low-cooc	yes
+dezembro	1	dezembro	1	aligned-seg	identity,low-cooc	yes
+abono	1	abono	1	aligned-seg	identity,low-cooc	yes
+vinte	1	vinte	1	aligned-seg	identity,low-cooc	yes
+oito	1	oito	1	aligned-seg	identity,low-cooc	yes
+banco	1	banco	1	aligned-seg	identity,low-cooc	yes
+reséberi	1	receber	0	confirmed	low-cooc	yes
+dereitu	1	direito	1	aligned-seg	low-cooc	yes
+sucial	1	social	1	aligned-seg	low-cooc	yes
+história	1	história	1	aligned-seg	identity,low-cooc	yes
+rio	1	rio	1	aligned-seg	identity,low-cooc	yes
+tesouro	1	tesouro	1	aligned-seg	proper,identity,low-cooc	no
+seis	1	seis	1	aligned-seg	identity,low-cooc	yes
+duzi	1	doze	1	aligned-seg	low-cooc	yes
+janeru	1	janeiro	1	aligned-seg	low-cooc	yes
+mediu	1	médio	1	aligned-seg	low-cooc	yes
+federal	1	federal	1	aligned-seg	proper,identity,low-cooc	no
+parâmetros	1	parâmetros	1	aligned-seg	identity,low-cooc	yes
+natureza	1	natureza	1	aligned-seg	identity,low-cooc	yes
+áridas	1	áridas	1	aligned-seg	identity,low-cooc	yes
+cooperará	1	cooperará	1	aligned-seg	identity,low-cooc	yes
+munetaria	1	monetária	1	aligned-seg	low-cooc	yes
+mueda	1	moeda	1	aligned-seg	low-cooc	yes
+nucleares	1	nucleares	1	aligned-seg	identity,low-cooc	yes
+plebisitu	1	plebiscito	1	aligned-seg	low-cooc	yes
+júri	1	júri	1	aligned-seg	identity,low-cooc	yes
+pruseder	1	proceder	1	aligned-seg	low-cooc	yes
+tumada	1	tomada	1	aligned-seg	low-cooc	yes
+sistema	1	sistema	1	aligned-seg	identity,low-cooc	yes
+prejuízu	1	prejuízo	1	aligned-seg	low-cooc	yes
+prizãu	1	prisão	1	aligned-seg	low-cooc	yes
+senadur	1	senador	1	aligned-seg	proper,low-cooc	no
+sustar	1	sustar	1	aligned-seg	identity,low-cooc	yes
+diretura	1	diretora	1	aligned-seg	low-cooc	yes
+terituriu	1	território	1	aligned-seg	proper,low-cooc	no
+agustu	1	agosto	1	aligned-seg	low-cooc	yes
+legislatura	1	legislatura	1	aligned-seg	identity,low-cooc	yes
+vedada	1	vedada	1	aligned-seg	identity,low-cooc	yes
+extraurdinária	1	extraordinária	1	aligned-seg	low-cooc	yes
+vedadu	1	vedado	1	aligned-seg	low-cooc	yes
+susiedade	1	sociedade	1	aligned-seg	low-cooc	yes
+sertu	1	certo	1	aligned-seg	low-cooc	yes
+infratores	1	infratores	1	aligned-seg	identity,low-cooc	yes
+resésu	1	recesso	1	aligned-seg	low-cooc	yes
+federativa	1	federativa	1	aligned-seg	proper,identity,low-cooc	no
+periudiku	1	periódico	1	aligned-seg	low-cooc	yes
+furma	1	forma	1	aligned-seg	low-cooc	yes
+efetivus	1	efetivos	1	aligned-seg	low-cooc	yes
+armadas	1	armadas	1	aligned-seg	proper,identity,low-cooc	no
+iniciativa	1	iniciativa	1	aligned-seg	identity,low-cooc	yes
+eleyturadu	1	eleitorado	1	aligned-seg	low-cooc	yes
+pelu	1	pelo	1	aligned-seg	low-cooc	yes
+perderãu	1	perderão	1	aligned-seg	low-cooc	yes
+decretu	1	decreto	1	aligned-seg	low-cooc	yes
+juizu	1	juízo	1	aligned-seg	low-cooc	yes
+plenariu	1	plenário	1	aligned-seg	low-cooc	yes
+legislativo	1	legislativo	1	aligned-seg	proper,identity,low-cooc	no
+vetadu	1	vetado	1	aligned-seg	low-cooc	yes
+despesa	1	despesa	1	aligned-seg	identity,low-cooc	yes
+supériures	1	superiores	1	aligned-seg	proper,low-cooc	no
+kazu	1	caso	1	aligned-seg	low-cooc	yes
+parágrafo	1	parágrafo	1	aligned-seg	identity,low-cooc	yes
+kúdigu	1	código	1	aligned-seg	low-cooc	yes
+horas	1	horas	1	aligned-seg	identity,low-cooc	yes
+paáragrafu	1	parágrafo	1	aligned-seg	low-cooc	yes
+alínea	1	alínea	1	aligned-seg	identity,low-cooc	yes
+karenta	1	quarenta	1	aligned-seg	low-cooc	yes
+asinari	1	assinar	1	aligned-verb	low-cooc	yes
+eleytu	1	eleito	1	aligned-seg	low-cooc	yes
+prezidenti	1	presidente	1	aligned-seg	proper,low-cooc	no
+ezunerari	1	exonerar	1	aligned-verb	low-cooc	yes
+publikari	1	publicar	1	aligned-verb	low-cooc	yes
+ezekutari	1	executar	1	aligned-verb	low-cooc	yes
+dispustu	1	disposto	1	aligned-seg	low-cooc	yes
+prezidiri	1	presidir	1	aligned-verb	low-cooc	yes
+permetiri	1	permitir	1	aligned-verb	low-cooc	yes
+surára	1	soldado	0	confirmed	low-cooc	yes
+projetu	1	projeto	1	aligned-seg	low-cooc	yes
+editari	1	editar	1	aligned-verb	low-cooc	yes
+relaturiu	1	relatório	1	aligned-seg	low-cooc	yes
+participari	1	participar	1	aligned-verb	low-cooc	yes
+reuniãu	1	reunião	1	aligned-seg	low-cooc	yes
+defeza	1	defesa	1	aligned-seg	low-cooc	yes
+demukratiku	1	democrático	1	aligned-seg	low-cooc	yes
+ezersitu	1	exército	1	aligned-seg	proper,low-cooc	no
+aéronautika	1	aeronáutica	1	aligned-seg	proper,low-cooc	no
+juizis	1	juízes	1	aligned-seg	low-cooc	yes
+estatutu	1	estatuto	1	aligned-seg	proper,low-cooc	no
+grau	1	grau	1	aligned-seg	identity,low-cooc	yes
+kursus	1	cursos	1	aligned-seg	low-cooc	yes
+sestupla	1	sêxtupla	1	aligned-seg	low-cooc	yes
+tríplisi	1	tríplice	1	aligned-seg	low-cooc	yes
+vitalisiedadi	1	vitaliciedade	1	aligned-seg	low-cooc	yes
+titulu	1	título	1	aligned-seg	low-cooc	yes
+juísu	1	juízo	1	aligned-seg	low-cooc	yes
+paz	1	paz	1	aligned-seg	identity,low-cooc	yes
+autunumia	1	autonomia	1	aligned-seg	low-cooc	yes
+papera	1	papel	0	confirmed	low-cooc	yes
+magistrados	1	magistrados	1	aligned-seg	identity,low-cooc	yes
+kaáturzi	1	quatorze	1	aligned-seg	low-cooc	yes
+eletruniko	1	eletrônico	1	aligned-seg	low-cooc	yes
+cinquenta	1	cinquenta	1	aligned-seg	identity,low-cooc	yes
+pur	1	por	1	aligned-seg	low-cooc	yes
+ssentu	1	cento	1	aligned-seg	low-cooc	yes
+xvii	1	xvi	1	aligned-seg	numeral,low-cooc	no
+xviii	1	xvii	1	aligned-seg	numeral,low-cooc	no
+xxii	1	xxi	1	aligned-seg	numeral,low-cooc	no
+xxiii	1	xxii	1	aligned-seg	numeral,low-cooc	no
+xxvii	1	xxvi	1	aligned-seg	numeral,low-cooc	no
+xxviii	1	xxvii	1	aligned-seg	numeral,low-cooc	no
+xxxii	1	xxxi	1	aligned-seg	numeral,low-cooc	no
+paulo	1	paulo	1	aligned-seg	identity,low-cooc	yes
+makú	1	macu	1	aligned-seg	low-cooc	yes
+kawarú	1	cavalo	0	confirmed	low-cooc	yes
+watarampuá	1	uatarampuá	1	aligned-seg	low-cooc	yes
+uatarampuá	1	uatarampuá	1	aligned-seg	identity,low-cooc	yes
+isabel	1	isabel	1	aligned-seg	identity,low-cooc	yes
+tuxaua	1	tuxaua	1	aligned-seg	identity,low-cooc	yes
+sumauma	1	sumaúma	1	aligned-seg	identity,low-cooc	yes
+mas	1	mas	1	aligned-seg	identity,low-cooc	yes
+kaxiri	1	caxiri	1	aligned-seg	low-cooc	yes
+pupunha	1	pupunha	1	aligned-seg	identity,low-cooc	yes
+bíblia	1	bíblia	1	aligned-seg	identity,low-cooc	yes
+tucunaré	1	tucunaré	1	aligned-seg	identity,low-cooc	yes
+kankãn	1	kankán	1	aligned-seg	identity,low-cooc	yes
+fon	1	fon	1	aligned-seg	identity,low-cooc	yes
+dedo	1	dedo	1	aligned-seg	identity,low-cooc	yes
+qui	1	que	1	aligned-seg	low-cooc	yes
+iauhixa	1	iauhixa	1	aligned-seg	identity,low-cooc	yes
+pitiápo	1	pitiápo	1	aligned-seg	identity,low-cooc	yes
+buopé	1	buopé	1	aligned-seg	identity,low-cooc	yes
+makará	1	makará	1	aligned-seg	identity,low-cooc	yes
+masuka	1	massoca	1	aligned-seg	low-cooc	yes
+feiticeiro	1	feiticeiro	1	aligned-seg	identity,low-cooc	yes
+interior	1	interior	1	aligned-seg	identity,low-cooc	yes
+nove	1	nove	1	aligned-seg	identity,low-cooc	yes
+páca	1	paca	1	aligned-seg	identity,low-cooc	yes
