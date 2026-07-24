@@ -143,6 +143,16 @@ every metric and every seed (P@1 +0.050 ± 0.007). See
 `experiments/03_crosslingual/control_multiseed.py` and
 `control_multiseed_results.json`.
 
+| Metric | PT (contact) | ES (control) | Gap |
+| ------ | ------------ | ------------ | --- |
+| P@1    | 0.281 ± 0.012 | 0.232 ± 0.005 | +0.050 |
+| P@5    | 0.545 ± 0.034 | 0.453 ± 0.009 | +0.091 |
+| P@10   | 0.673 ± 0.030 | 0.568 ± 0.006 | +0.104 |
+| MRR    | 0.406 ± 0.018 | 0.340 ± 0.006 | +0.066 |
+
+Portuguese wins on every metric across all 5 seeds. Because the Spanish set is
+machine-translated from the Portuguese source, the gap is a conservative estimate.
+
 **Key findings**
 
 1. Fine-tuning improves Precision@1 by **22.5×** over zero-shot XLM-R.
