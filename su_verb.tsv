@@ -1,0 +1,39 @@
+n	dup_of	source	pt_trigger	aux	main	agrees	kuri	movement	verdict	nhe	pt
+1		Navarro	vou matar	a-sú	a-yuká	yes	yes	?	future?	Mairamé kurí bũa , ixé asú kurí ayuká indé arama kwá tukunaré .	Quando eu for grande , eu vou matar para você este tucunaré .
+2		Navarro	Vou escrever	A-sú	a-mupinima	yes	no	?	future?	Asú amupinima se iwí resewara .	Vou escrever o que é relativo à minha terra .
+3		Navarro	Vou escrever	A-sú	a-mupinima	yes	no	?	future?	Asú amupinima sesewara .	Vou escrever o que é relativo a ela .
+4		Navarro	vou contar	a-sú	a-mbeú	yes	no	?	future?	Manungara amaã waá asú ambeú penhẽ arama .	Algo que vi vou contar para vocês .
+5		Navarro	vai falar	u-sú	u-purungitá	yes	no	?	future?	Pedro usú upurungitá Maria irũmu suka upé .	Pedro vai falar com Maria na sua casa .
+6		Navarro	Vou fazer	A-sú	a-munhã	yes	no	?	future?	Asú amunhã yepé kakurí senundé .	Vou fazer um cacuri antes dele .
+7		Navarro	vai fazer	u-sú	u-munhã	yes	no	?	future?	Se paya rendira usú umunhã uí .	A irmã de meu pai vai fazer farinha .
+8		Navarro	vou andar	a-sú	a-watá	yes	no	likely	review	Mayé taá asú awatá se retama kití ?	Como vou andar lá para a minha terra ?
+9	8	Navarro	vou andar	a-su	a-uatá	yes	no	likely	review	Maié taá asu auatá se retama kiti ?	Como vou andar lá para a minha terra ?
+10		Navarro	vai dormir	u-su	u-kíri	yes	no	?	future?	Umbaú riré , Maria mimbira usu ukíri .	Depois de comer , o filho de Maria vai dormir .
+11	1	Navarro	vou matar	a-su	a-iuká	yes	yes	?	future?	Mairamé kuri bũa , ixé asu kuri aiuká indé arama kuá tukunaré .	Quando eu for grande , eu vou matar para você este tucunaré .
+12		Navarro	vai a mulher	usu			no		NO SECOND VERB -- lexical 'go', reject	Makiti taá kunhã usu ?	Para onde vai a mulher ?
+13	4	Navarro	vou contar	a-su	a-mbeú	yes	no	?	future?	Manungara amaã uaá asu ambeú penhẽ arã .	Algo que vi vou contar para vocês .
+14		Navarro	vai passear	u-su	u-uatá-uatá	yes	no	?	future?	Maria anama usu uuatá-uatá	A família de Maria vai passear
+15	5	Navarro	vai falar	u-su	u-purungitá	yes	no	?	future?	Pedro usu upurungitá Maria irũmu suka upé .	Pedro vai falar com Maria na sua casa .
+16		Navarro	vou andar	a-su	a-uatá	yes	no	likely	review	Maié taá asu auatá se retama kiti amaã arã nhúntu se anama-itá ?	Como vou andar para os lados da minha terra somente para ver meus parentes ?
+17		Navarro	vai embarcar	u-su	u-ruári	yes	no	likely	review	Asuí aé usu uruári i igara mirá suiuara upé .	Depois , ela vai embarcar em sua canoa de madeira .
+18	2	Navarro	Vou escrever	A-su	a-mupinima	yes	no	?	future?	Asu amupinima se iuí reseuara .	Vou escrever o que ( é ) relativo à minha terra .
+19		Navarro	Vou escrever	A-su	a-mupinima	yes	no	?	future?	Asu amupinima seseuara .	Vou escrever o que ( é ) relativo a ela ( a história dela ) .
+20		Navarro	vai carpir	u-su	u-kapíri	yes	no	likely	review	Pedro usu ukapíri i kupixaua	Pedro vai carpir sua roça
+21		Navarro	Vamos cortar	Ia-su	ia-munuka	yes	no	?	future?	Iasu iamunuka kuaíra mirá iamunhã arama kuiuara , iasapi arama aintá .	Vamos cortar poucas árvores para fazer coivara , para queimá-las .
+22	6	Navarro	Vou fazer	A-su	a-munhã	yes	no	?	future?	Asu amunhã iepé kakuri senundé .	Vou fazer um cacuri antes dele .
+23		Navarro	vai ver	u-su	u-maã	yes	no	?	future?	Maria usu umaã i mena , i mimbira kuíri .	Maria vai ver seu marido e seu filho agora .
+24	7	Navarro	vai fazer	u-su	u-munhã	yes	no	?	future?	Se paia rendira usu umunhã uí .	A irmã de meu pai vai fazer farinha .
+25		Navarro	vai dormir	u-su	u-kíri	yes	no	?	future?	Pedro , mairamé taá indé remupinima ukapi mamé Lúcia usu ukíri ?	Pedro , quando você pintará o quarto em que Lúcia vai dormir ?
+26		Navarro	vai hospedar	u-su	u-mupitá	yes	no	?	future?	Maria usu umupitá i amũ suka upé té akaiú pisasu iupirungaua .	Maria vai hospedar sua irmã em sua casa até o começo do ano novo .
+27		Navarro	Vamos comer	Ia-su	ia-mbaú	yes	no	?	future?	Iasu iambaú !	Vamos comer !
+28		Casasnovas	Vamos passear	Ya-sú	ya-watá	yes	no	likely	review	Yasú yawatá .	Vamos passear .
+29		Casasnovas	Vamos falar	Ya-sú	ya-purungitá	yes	no	?	future?	Yasú yapurungitá nheengatú .	Vamos falar nheengatú .
+30		Casasnovas	Vamos passear	Ya-sú	ya-watá	yes	no	likely	review	Yasú yawatá puranga .	Vamos passear bem .
+31		Casasnovas	vamos queimar	ya-sú	ya-sapí	yes	no	?	future?	Wirandé panhé yandé yasú yasapí kupixá .	Amanhã todos nós vamos queimar a roça .
+32		Casasnovas	irei passear	a-sú	a-watá	yes	yes	likely	review	Usika ramé ne paya , asú kurí awatá ne irumu .	Se chegar teu pai , irei passear com você .
+33		Casasnovas	vamos cortar	ya-sú	ya-munuka	yes	no	?	future?	Wirandé yandé pawa yasú yamunuka karanaí .	Amanhã todos nós vamos cortar caraná .
+34		Casasnovas	vou trabalhar	a-sú	a-purakí	yes	no	?	future?	Kuíri ti asú apurakí .	Agora não vou trabalhar .
+35		Casasnovas	vou pescar	a-sú	a-pinaitika	yes	no	likely	review	Usika ramé se paya , asú apinaitika .	Se chegar meu pai , vou pescar .
+36		Casasnovas	vou deitar	a-sú	a-yenú	yes	no	?	future?	Kuíri asú ayenú , sasí se akanga .	Agora vou deitar , está doente minha cabeça .
+37		Casasnovas	Vou pescar	A-sú	a-pinaitika	yes	no	likely	review	Asú apinaitika .	Vou pescar .
+38		Tycho	Vamos medir	Ya-sú	ya-saã	yes	no	?	future?	Yasú yasaã yané kirimbasawa .	Vamos medir a nossa força .

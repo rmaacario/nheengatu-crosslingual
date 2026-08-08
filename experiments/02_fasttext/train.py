@@ -24,7 +24,10 @@ if CORPUS_PT.exists():
         model='skipgram',
         dim=300,
         epoch=20,
-        minCount=1
+        minCount=1,
+        minn=3,
+        maxn=6,
+        thread=1
     )
     model_pt.save_model(str(OUTPUT_DIR / "model_clean.pt.bin"))
     print(f"✅ Portuguese model saved ({OUTPUT_DIR / 'model_clean.pt.bin'})")
@@ -39,7 +42,10 @@ if CORPUS_NHE.exists():
         model='skipgram',
         dim=300,
         epoch=20,
-        minCount=1
+        minCount=1,
+        minn=3,
+        maxn=6,
+        thread=1
     )
     model_nhe.save_model(str(OUTPUT_DIR / "model_clean.nhe.bin"))
     print(f"✅ Nheengatu model saved ({OUTPUT_DIR / 'model_clean.nhe.bin'})")

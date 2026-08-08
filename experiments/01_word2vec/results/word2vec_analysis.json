@@ -1,0 +1,250 @@
+{
+  "geometry": {
+    "PT": {
+      "mean": 0.8878,
+      "sd": 0.1963
+    },
+    "NHE": {
+      "mean": 0.8081,
+      "sd": 0.2625
+    },
+    "random": {
+      "mean": 0.0,
+      "sd": 0.0999
+    }
+  },
+  "morphology": {
+    "control_mean": 0.8074,
+    "sources": [
+      "Cruz 2011",
+      "Ávila 2021"
+    ],
+    "morphemes": [
+      {
+        "morpheme": "itá",
+        "gloss": "plural (Cruz: particle; Ávila: suffix)",
+        "kind": "suffix",
+        "n": 91,
+        "scored": true,
+        "mean": 0.8594,
+        "median": 0.9365,
+        "delta": 0.0519,
+        "d": 0.209,
+        "verdict": "weak"
+      },
+      {
+        "morpheme": "sa(wa)",
+        "gloss": "event nominaliser (Cruz)",
+        "kind": "suffix",
+        "n": 84,
+        "scored": true,
+        "mean": 0.8715,
+        "median": 0.9219,
+        "delta": 0.064,
+        "d": 0.305,
+        "verdict": "weak"
+      },
+      {
+        "morpheme": "sa(ra)",
+        "gloss": "agentive nominaliser (Cruz)",
+        "kind": "suffix",
+        "n": 2,
+        "scored": false
+      },
+      {
+        "morpheme": "wara",
+        "gloss": "provenance deriver, Cruz DNP",
+        "kind": "suffix",
+        "n": 11,
+        "scored": true,
+        "mean": 0.8623,
+        "median": 0.9172,
+        "delta": 0.0549,
+        "d": 0.26,
+        "verdict": "weak"
+      },
+      {
+        "morpheme": "wasú",
+        "gloss": "augmentative (Ávila)",
+        "kind": "suffix",
+        "n": 3,
+        "scored": false
+      },
+      {
+        "morpheme": "arã",
+        "gloss": "prospective dative (Cruz)",
+        "kind": "suffix",
+        "n": 16,
+        "scored": true,
+        "mean": 0.8829,
+        "median": 0.9212,
+        "delta": 0.0755,
+        "d": 0.373,
+        "verdict": "weak"
+      },
+      {
+        "morpheme": "te",
+        "gloss": "focus, Cruz FOC",
+        "kind": "suffix",
+        "n": 13,
+        "scored": true,
+        "mean": 0.8478,
+        "median": 0.869,
+        "delta": 0.0404,
+        "d": 0.198,
+        "verdict": "weak"
+      },
+      {
+        "morpheme": "yu-",
+        "gloss": "reflexive/reciprocal, Cruz R/R",
+        "kind": "prefix",
+        "n": 15,
+        "scored": true,
+        "mean": 0.8498,
+        "median": 0.9389,
+        "delta": 0.0424,
+        "d": 0.196,
+        "verdict": "weak"
+      },
+      {
+        "morpheme": "ta-",
+        "gloss": "3pl dynamic series A, Cruz 3plA",
+        "kind": "prefix",
+        "n": 38,
+        "scored": true,
+        "mean": 0.7974,
+        "median": 0.8529,
+        "delta": -0.0101,
+        "d": -0.039,
+        "verdict": "none"
+      }
+    ]
+  },
+  "orthography": {
+    "types": 7973,
+    "normalised_types": 6249,
+    "duplicate_pct": 21.62,
+    "variant_groups": 1102,
+    "hapax_raw_pct": 60.82,
+    "hapax_normalised_pct": 56.83,
+    "same_word_cosine_mean": 0.792,
+    "same_word_cosine_d": -0.052,
+    "same_word_below_baseline": 182,
+    "grapheme_profile": {
+      "Constitution": {
+        "ã": 12.07,
+        "ẽ": 5.54,
+        "ῖ": 0.97,
+        "ũ": 6.71,
+        "w": 12.43,
+        "y": 15.5,
+        "k": 20.89,
+        "á": 25.0,
+        "é": 11.13,
+        "í": 7.29,
+        "-": 2.86
+      },
+      "Navarro": {
+        "ã": 7.16,
+        "ẽ": 1.51,
+        "ῖ": 0.0,
+        "ũ": 1.39,
+        "w": 2.83,
+        "y": 1.85,
+        "k": 20.59,
+        "á": 16.11,
+        "é": 17.22,
+        "í": 5.14,
+        "-": 3.09
+      },
+      "Casasnovas": {
+        "ã": 4.32,
+        "ẽ": 0.0,
+        "ῖ": 0.0,
+        "ũ": 0.42,
+        "w": 15.4,
+        "y": 14.24,
+        "k": 23.95,
+        "á": 12.66,
+        "é": 17.83,
+        "í": 12.03,
+        "-": 0.32
+      },
+      "Tycho": {
+        "ã": 10.21,
+        "ẽ": 4.33,
+        "ῖ": 0.0,
+        "ũ": 1.16,
+        "w": 1.82,
+        "y": 1.71,
+        "k": 8.48,
+        "á": 19.85,
+        "é": 11.79,
+        "í": 10.27,
+        "-": 0.94
+      }
+    }
+  },
+  "alignment": {
+    "direito": {
+      "nheengatu": "direitu",
+      "sentences": 58,
+      "coverage": 0.241,
+      "untranslated": false,
+      "reliable": false,
+      "alternatives": [
+        "direito",
+        "juiz",
+        "yupitásúka"
+      ]
+    },
+    "justiça": {
+      "nheengatu": "justisa",
+      "sentences": 65,
+      "coverage": 0.754,
+      "untranslated": false,
+      "reliable": true,
+      "alternatives": [
+        "tribunau",
+        "do",
+        "kuáyé"
+      ]
+    },
+    "estado": {
+      "nheengatu": "istadu",
+      "sentences": 118,
+      "coverage": 0.593,
+      "untranslated": false,
+      "reliable": true,
+      "alternatives": [
+        "yaára",
+        "ministru",
+        "tẽdá"
+      ]
+    },
+    "lei": {
+      "nheengatu": "ley",
+      "sentences": 371,
+      "coverage": 0.313,
+      "untranslated": false,
+      "reliable": true,
+      "alternatives": [
+        "suãtisá",
+        "ũbeu",
+        "kuá"
+      ]
+    },
+    "poder": {
+      "nheengatu": "poder",
+      "sentences": 82,
+      "coverage": 0.098,
+      "untranslated": true,
+      "reliable": false,
+      "alternatives": [
+        "judisiariu",
+        "kirῖbawasá",
+        "umuyã"
+      ]
+    }
+  }
+}

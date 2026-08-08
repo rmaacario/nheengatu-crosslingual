@@ -1,0 +1,272 @@
+{
+  "geometry": {
+    "PT": {
+      "mean": 0.5136,
+      "sd": 0.2088
+    },
+    "NHE": {
+      "mean": 0.5889,
+      "sd": 0.2364
+    }
+  },
+  "morphology": {
+    "morphemes": [
+      {
+        "morpheme": "itá",
+        "source": "C/A",
+        "gloss": "plural",
+        "n": 373,
+        "scored": true,
+        "contested": true,
+        "cosine": 0.7332,
+        "control_cosine": 0.9216,
+        "overlap": 0.4573,
+        "cohens_d": -1.561,
+        "unmatched": 2
+      },
+      {
+        "morpheme": "sa(wa)",
+        "source": "C",
+        "gloss": "event nominaliser",
+        "n": 329,
+        "scored": true,
+        "contested": false,
+        "cosine": 0.8997,
+        "control_cosine": 0.9191,
+        "overlap": 0.5526,
+        "cohens_d": -0.168,
+        "unmatched": 20
+      },
+      {
+        "morpheme": "sa(ra)",
+        "source": "C",
+        "gloss": "agentive nominaliser",
+        "n": 3,
+        "scored": false,
+        "contested": false
+      },
+      {
+        "morpheme": "wara",
+        "source": "C",
+        "gloss": "provenance deriver (DNP)",
+        "n": 39,
+        "scored": true,
+        "contested": false,
+        "cosine": 0.6881,
+        "control_cosine": 0.9214,
+        "overlap": 0.3507,
+        "cohens_d": -1.97,
+        "unmatched": 0
+      },
+      {
+        "morpheme": "wasú",
+        "source": "A",
+        "gloss": "augmentative",
+        "n": 14,
+        "scored": true,
+        "contested": false,
+        "cosine": 0.896,
+        "control_cosine": 0.9262,
+        "overlap": 0.4123,
+        "cohens_d": -0.35,
+        "unmatched": 0
+      },
+      {
+        "morpheme": "arã",
+        "source": "C",
+        "gloss": "prospective dative",
+        "n": 115,
+        "scored": true,
+        "contested": false,
+        "cosine": 0.9325,
+        "control_cosine": 0.9178,
+        "overlap": 0.5079,
+        "cohens_d": 0.146,
+        "unmatched": 4
+      },
+      {
+        "morpheme": "te",
+        "source": "C",
+        "gloss": "focus (FOC)",
+        "n": 51,
+        "scored": true,
+        "contested": false,
+        "cosine": 0.9146,
+        "control_cosine": 0.9018,
+        "overlap": 0.4683,
+        "cohens_d": 0.117,
+        "unmatched": 1
+      },
+      {
+        "morpheme": "yu-",
+        "source": "C",
+        "gloss": "reflexive/reciprocal (R/R)",
+        "n": 63,
+        "scored": true,
+        "contested": false,
+        "cosine": 0.9096,
+        "control_cosine": 0.949,
+        "overlap": 0.5871,
+        "cohens_d": -0.335,
+        "unmatched": 9
+      },
+      {
+        "morpheme": "ta-",
+        "source": "C",
+        "gloss": "3pl dynamic series A",
+        "n": 134,
+        "scored": true,
+        "contested": false,
+        "cosine": 0.8398,
+        "control_cosine": 0.9068,
+        "overlap": 0.5305,
+        "cohens_d": -0.524,
+        "unmatched": 10
+      }
+    ],
+    "nonce_control": [
+      {
+        "morpheme": "itá",
+        "n": 373,
+        "real": 0.7332,
+        "nonce": 0.9604,
+        "cohens_d": -2.015
+      },
+      {
+        "morpheme": "sa(wa)",
+        "n": 329,
+        "real": 0.8997,
+        "nonce": 0.9711,
+        "cohens_d": -1.021
+      },
+      {
+        "morpheme": "wara",
+        "n": 39,
+        "real": 0.6881,
+        "nonce": 0.9529,
+        "cohens_d": -2.373
+      },
+      {
+        "morpheme": "wasú",
+        "n": 14,
+        "real": 0.896,
+        "nonce": 0.9481,
+        "cohens_d": -0.695
+      },
+      {
+        "morpheme": "arã",
+        "n": 115,
+        "real": 0.9325,
+        "nonce": 0.9708,
+        "cohens_d": -0.636
+      },
+      {
+        "morpheme": "te",
+        "n": 51,
+        "real": 0.9146,
+        "nonce": 0.9646,
+        "cohens_d": -0.867
+      },
+      {
+        "morpheme": "yu-",
+        "n": 63,
+        "real": 0.9096,
+        "nonce": 0.9843,
+        "cohens_d": -0.856
+      },
+      {
+        "morpheme": "ta-",
+        "n": 134,
+        "real": 0.8398,
+        "nonce": 0.9692,
+        "cohens_d": -1.55
+      }
+    ],
+    "offset_coherence": [
+      {
+        "morpheme": "itá",
+        "n": 373,
+        "within": 0.6226,
+        "between": 0.0483,
+        "cohens_d": 2.097
+      },
+      {
+        "morpheme": "sa(wa)",
+        "n": 329,
+        "within": 0.4613,
+        "between": 0.1048,
+        "cohens_d": 1.004
+      },
+      {
+        "morpheme": "wara",
+        "n": 39,
+        "within": 0.4683,
+        "between": 0.0474,
+        "cohens_d": 1.211
+      },
+      {
+        "morpheme": "wasú",
+        "n": 14,
+        "within": 0.1232,
+        "between": 0.0416,
+        "cohens_d": 0.236
+      },
+      {
+        "morpheme": "arã",
+        "n": 115,
+        "within": 0.2045,
+        "between": 0.154,
+        "cohens_d": 0.136
+      },
+      {
+        "morpheme": "te",
+        "n": 51,
+        "within": 0.0615,
+        "between": -0.023,
+        "cohens_d": 0.211
+      },
+      {
+        "morpheme": "yu-",
+        "n": 63,
+        "within": 0.5808,
+        "between": 0.207,
+        "cohens_d": 1.034
+      },
+      {
+        "morpheme": "ta-",
+        "n": 134,
+        "within": 0.7688,
+        "between": 0.1785,
+        "cohens_d": 2.376
+      }
+    ],
+    "sources": [
+      "Cruz 2011",
+      "Ávila 2021"
+    ]
+  },
+  "plurals": {
+    "pairs": 83,
+    "cosine_min": 0.3417,
+    "cosine_median": 0.8341,
+    "cosine_max": 0.9603,
+    "in_paper_band_0.88_0.93": 15,
+    "below_paper_band": 59,
+    "borrowed": {
+      "validated inventory": 10,
+      "seed dictionary (literal)": 10,
+      "phonological fold vs seed": 24,
+      "phonological fold vs PT corpus": 23
+    },
+    "borrowed_union": 36,
+    "borrowed_all_agree": 5
+  },
+  "retrieval": {
+    "n": 1000,
+    "p_at_1": 0.0,
+    "p_at_5": 0.006,
+    "p_at_10": 0.013,
+    "mrr": 0.0092,
+    "random_mrr": 0.0075
+  }
+}

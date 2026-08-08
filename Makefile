@@ -30,12 +30,15 @@ help:
 	@echo "  make test-unit        Run unit tests"
 	@echo ""
 	@echo "  EXPERIMENTS:"
-	@echo "  make exp-word2vec     Train Word2Vec models"
-	@echo "  make exp-fasttext     Train FastText models"
+	@echo "  make exp-word2vec     Train Word2Vec models + analysis"
+	@echo "  make exp-fasttext     Train FastText models + analysis"
+	@echo "  make exp-crosslingual Procrustes alignment"
+	@echo "  make exp-bm25         BM25 retrieval baseline"
+	@echo "  make exp-xlmr-base    XLM-R zero-shot retrieval"
 	@echo "  make exp-xlmr         XLM-R fine-tuning (Colab)"
 	@echo "  make exp-viz          Generate visualizations"
 	@echo "  make exp-typology     Typological analysis"
-	@echo "  make exp-all          Run all experiments"
+	@echo "  make exp-all          Run all local experiments"
 	@echo ""
 	@echo "  MAINTENANCE:"
 	@echo "  make clean            Remove output files"
@@ -94,11 +97,14 @@ distclean: clean
 
 exp-word2vec:
 	@echo "=== Training Word2Vec ==="
-	cd experiments/01_word2vec && python train_word2vec.py
+	$(PYTHON) experiments/01_word2vec/train_word2vec.py
+	@echo ""
+	@echo "=== Word2Vec Analysis ==="
+	$(PYTHON) experiments/01_word2vec/analyze_results.py
 
 exp-crosslingual:
 	@echo "=== Cross-lingual Alignment ==="
-	@echo "Run: cd experiments/03_crosslingual && python align_vecmap.py"
+	$(PYTHON) experiments/03_crosslingual/align_vecmap.py
 
 exp-xlmr:
 	@echo "=== XLM-R Fine-tuning ==="
@@ -112,7 +118,7 @@ exp-typology:
 	@echo "=== Typological Analysis ==="
 	cd experiments/06_typological_analysis && python compare_por_yrl.py
 
-exp-all: exp-word2vec exp-viz exp-typology
+exp-all: exp-word2vec exp-fasttext exp-bm25 exp-viz exp-typology
 	@echo "✅ All compatible experiments done!"
 
 # ============================================================
@@ -121,27 +127,21 @@ exp-all: exp-word2vec exp-viz exp-typology
 
 prepare-fasttext:
 	@echo "=== Preparing FastText corpora ==="
-	@if [ ! -f data/processed/corpus_clean.pt ]; then \
-		echo "Creating corpus_clean.pt from corpus_clean.json..."; \
-		python -c "import json; data=json.load(open('data/processed/corpus_clean.json')); open('data/processed/corpus_clean.pt','w').write('\n'.join([d['pt'] for d in data]))"; \
-		echo "✅ corpus_clean.pt created"; \
-	fi
-	@if [ ! -f data/processed/corpus_clean.nhe ]; then \
-		echo "Creating corpus_clean.nhe from corpus_clean.json..."; \
-		python -c "import json; data=json.load(open('data/processed/corpus_clean.json')); open('data/processed/corpus_clean.nhe','w').write('\n'.join([d['nhe'] for d in data]))"; \
-		echo "✅ corpus_clean.nhe created"; \
-	fi
+	@for lang in pt nhe; do \
+		if [ ! -f data/processed/corpus_clean.$$lang ]; then \
+			echo "Creating corpus_clean.$$lang from corpus_clean.json..."; \
+			$(PYTHON) -c "import json; d=json.load(open('data/processed/corpus_clean.json')); open('data/processed/corpus_clean.$$lang','w').write('\n'.join(x['$$lang'] for x in d))"; \
+		fi; \
+	done
 	@echo "✅ FastText data ready"
 
-# Update exp-fasttext to prepare data first
-exp-fasttext:
+exp-fasttext: prepare-fasttext
+	@echo ""
 	@echo "=== FastText Training ==="
-	@cd experiments/02_fasttext && \
-		[ -f corpus_clean.pt ] || python -c "import json; d=json.load(open('../../data/processed/corpus_clean.json')); open('corpus_clean.pt','w').write('\n'.join([x['pt'] for x in d]))"
-	cd experiments/02_fasttext && python train.py
+	cd experiments/02_fasttext && $(PYTHON) train.py
 	@echo ""
 	@echo "=== Exploring FastText Models ==="
-	cd experiments/02_fasttext && python explore_clean.py
+	cd experiments/02_fasttext && $(PYTHON) explore_clean.py
 
 exp-bm25:
 	@echo "=== BM25 Baseline ==="

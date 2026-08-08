@@ -156,7 +156,7 @@ machine-translated from the Portuguese source, the gap is a conservative estimat
 **Key findings**
 
 1. Fine-tuning improves Precision@1 by **22.5×** over zero-shot XLM-R.
-2. A **61.7% hapax rate** reflects Nheengatu's agglutinative morphology.
+2. A **60.6% hapax rate** reflects Nheengatu's agglutinative morphology.
 3. The model learns construction-level patterns (e.g. existential *há* → *aikué*).
 4. Performance varies strongly by domain (0.057–0.387), so domain adaptation matters.
 5. Portuguese beats Spanish as a transfer source, consistent with contact-driven convergence.
