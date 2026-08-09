@@ -66,3 +66,8 @@ coverage.xml
 
 # OS
 Thumbs.db
+
+# Local venvs for the URIEL experiments (see experiments/06_typological_analysis)
+.venv-urielplus/
+l2v/
+l2v-env/

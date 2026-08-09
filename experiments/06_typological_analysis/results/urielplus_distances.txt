@@ -1,0 +1,47 @@
+URIEL+ distances to Nheengatu (nhen1239)
+Khan et al. 2025, urielplus 1.2, Python 3.10, macOS arm64.
+Full pipeline in the order of the official demo.py:
+    reset -> set_cache(True) -> integrate_databases() -> softimpute_imputation()
+All six databases integrated: UPDATED_SAPHON, BDPROTO, GRAMBANK, APICS, EWAVE,
+GLOTTOLOG. Metric: angular. Aggregation: U. fill_with_base_lang: True.
+Run 2026-08-09, ~62 min wall clock (Glottolog integration ~44 min).
+
+distance         portuguese      spanish     tupinamba      guarani_py
+                 (port1283)   (stan1288)    (tupi1273)      (para1311)
+----------------------------------------------------------------------
+genetic              1.0000       1.0000        0.0000          0.6545
+syntactic            0.6113       0.6649        0.5403          0.7078
+geographic           0.2936       0.3000        0.1520          0.1274
+featural             0.5913       0.6203        0.4744          0.6348
+inventory            0.4892       0.5065        0.2817          0.5378
+phonological         0.4121       0.5922        0.3445          0.5207
+
+
+COMPARISON WITH URIEL (Littell et al. 2017)
+-------------------------------------------
+Syntactic distance to Nheengatu, full precision from URIEL's distances.zip
+versus URIEL+ after integration and imputation:
+
+                URIEL 2017    URIEL+ 2025    change
+portuguese          0.6128         0.6113     -0.002
+spanish             0.5588         0.6649     +0.106
+
+Under URIEL, Spanish is closer to Nheengatu by 0.054. Under URIEL+, Portuguese
+is closer by 0.054. The sign reverses and the magnitude is preserved.
+
+The reversal is driven entirely by Spanish. Portuguese barely moves. In URIEL,
+Nheengatu has no observed syntactic features (0/103 across WALS, SSWL and
+Ethnologue), so its vector is a k-NN imputation from genealogical neighbours;
+Grambank supplies 183 observed features in URIEL+, and the imputed proximity to
+Spanish disappears.
+
+Portuguese is closer than Spanish on every dimension except genetic, where both
+are at the 1.0 ceiling.
+
+
+CAVEAT ON GENETIC DISTANCE
+--------------------------
+tupinamba-nheengatu returns 0.0000 here, and 0.25 in URIEL. Exact zero between
+an ancestor and its descendant is implausible as a measurement; treat the
+genetic column as unreliable for these languages. In URIEL, genetic_distance
+between grn (Guarani macrolanguage) and gug (Paraguayan Guarani) is also 1.0.
