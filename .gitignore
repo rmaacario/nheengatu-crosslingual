@@ -71,3 +71,4 @@ Thumbs.db
 .venv-urielplus/
 l2v/
 l2v-env/
+experiments/06_typological_analysis/*.md
